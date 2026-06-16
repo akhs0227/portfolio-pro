@@ -1,1 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>내 미국주식 포트폴리오</title>
 
+<style>
+body{
+  background:#0f1117;
+  color:white;
+  font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+  margin:0;
+  padding:20px;
+}
+
+.card{
+  background:#1a1d25;
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:20px;
+}
+
+.total{
+  font-size:42px;
+  font-weight:bold;
+}
+
+.profit{
+  color:#ff4d67;
+  font-size:22px;
+  margin-top:10px;
+}
+
+.stock{
+  display:flex;
+  justify-content:space-between;
+  padding:14px 0;
+  border-bottom:1px solid #2a2e39;
+}
+
+.stock:last-child{
+  border-bottom:none;
+}
+
+.name{
+  font-size:20px;
+  font-weight:600;
+}
+
+.amount{
+  text-align:right;
+}
+
+.green{
+  color:#4caf50;
+}
+
+.red{
+  color:#ff4d67;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>내 투자</h2>
+<div class="total">9,352,788원</div>
+<div class="profit">+1,603,731원 (20.6%)</div>
+</div>
+
+<div class="card">
+
+<div class="stock">
+<div class="name">애플</div>
+<div class="amount">
+2,404,731원<br>
+<span class="red">+63.0%</span>
+</div>
+</div>
+
+<div class="stock">
+<div class="name">SCHD</div>
+<div class="amount">
+1,383,401원<br>
+<span class="red">+32.6%</span>
+</div>
+</div>
+
+<div class="stock">
+<div class="name">일라이 릴리</div>
+<div class="amount">
+1,341,427원<br>
+<span class="red">+12.5%</span>
+</div>
+</div>
+
+<div class="stock">
+<div class="name">엔비디아</div>
+<div class="amount">
+1,265,500원<br>
+<span class="green">-3.1%</span>
+</div>
+</div>
+
+<div class="stock">
+<div class="name">알파벳 A</div>
+<div class="amount">
+1,123,651원<br>
+<span class="green">-0.3%</span>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
